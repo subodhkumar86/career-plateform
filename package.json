@@ -8,5 +8,6 @@
     "test": "npm run test -w apps/api",
     "install:all": "npm install"
   },
+  "dependencies": { "next": "^15.1.4" },
   "devDependencies": { "concurrently": "^9.1.2" }
 }
